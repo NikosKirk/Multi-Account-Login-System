@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+  <title>Login</title>
+  <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+<form id="loginForm">
+  <h2>Login</h2>
+
+  <input type="text" id="loginInput" placeholder="Username or email" required>
+  <div id="loginInputError" class="error-msg"></div> <!-- error message here -->
+
+  <div class="input-row">
+    <input type="password" id="password" placeholder="Password" required>
+    <label>
+      <input type="checkbox" onclick="showPasswordById('password')"> Show
+    </label>
+  </div>
+  <div id="passwordError" class="error-msg"></div> <!-- error message here -->
+
+  <button type="button" id="loginSubmitBtn">Login</button>
+  <a href="index.html" id="backBtn">Back</a>
+</form>
+
+  
+  <script src="index.js"></script>
+ 
+  
+</body>
+</html>

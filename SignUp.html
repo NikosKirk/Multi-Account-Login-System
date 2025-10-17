@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<form id="signUpForm">
+  <h2>Sign Up</h2>
+
+  <input type="text" id="newUsername" placeholder="Username" required>
+  <div class="error-msg" id="usernameError"></div>
+
+  <div class="input-row">
+    <input type="password" id="newPassword" placeholder="Password" required> 
+    <label>
+      <input type="checkbox" onclick="showPasswordById('newPassword')"> Show
+    </label>
+  </div>
+  <div class="error-msg" id="passwordError"></div>
+
+  <div class="input-row">
+    <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+    <label>
+      <input type="checkbox" onclick="showPasswordById('confirmPassword')"> Show
+    </label>
+  </div>
+  <div class="error-msg" id="confirmPasswordError"></div>
+
+  <input type="email" id="email" placeholder="Email" required>
+  <div class="error-msg" id="emailError"></div>
+
+  <button type="button" id="signUpSubmitBtn">Sign Up</button>
+  <a href="index.html" id="backBtn">Back</a>
+  <a href="../passwordGenerator/index.html" id="passwordGenBtn" target="_blank">Password Generator</a>
+</form>
+
+  
+  <script src="index.js"></script>
+</body>
+</html>
